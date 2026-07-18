@@ -62,6 +62,7 @@ export default class TicketService {
 
     // Get the counts of each ticket type from the request and add them to the counts object
     for (const request of ticketTypeRequests) {
+      //count helps aggregate the number of tickets for each type using the bracket notation for dynamic property access
       counts[request.getTicketType()] += request.getNoOfTickets();
     }
 
